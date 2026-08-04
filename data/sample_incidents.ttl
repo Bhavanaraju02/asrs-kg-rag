@@ -1,0 +1,77 @@
+@prefix asrs: <http://example.org/asrs-kg#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Sample knowledge graph — aviation safety incidents (public-domain style sample data)
+# Schema mirrors: Aircraft, Component, Defect, MaintenanceAction, Location
+
+asrs:incident_001 a asrs:Incident ;
+    rdfs:label "Hydraulic pressure loss during descent" ;
+    asrs:involvesAircraft asrs:EC135 ;
+    asrs:involvesComponent asrs:HydraulicPump ;
+    asrs:hasDefect asrs:PressureLoss ;
+    asrs:locatedAt asrs:MainRotorSystem ;
+    asrs:requiresAction asrs:InspectSeals ;
+    asrs:severity "Medium" .
+
+asrs:incident_002 a asrs:Incident ;
+    rdfs:label "Tail rotor vibration exceeding limits" ;
+    asrs:involvesAircraft asrs:EC135 ;
+    asrs:involvesComponent asrs:TailRotorBlade ;
+    asrs:hasDefect asrs:ExcessiveVibration ;
+    asrs:locatedAt asrs:TailBoom ;
+    asrs:requiresAction asrs:BalanceCheck ;
+    asrs:severity "High" .
+
+asrs:incident_003 a asrs:Incident ;
+    rdfs:label "Engine oil pressure warning light" ;
+    asrs:involvesAircraft asrs:AS350 ;
+    asrs:involvesComponent asrs:OilPump ;
+    asrs:hasDefect asrs:PressureLoss ;
+    asrs:locatedAt asrs:EngineBay ;
+    asrs:requiresAction asrs:ReplacePump ;
+    asrs:severity "High" .
+
+asrs:incident_004 a asrs:Incident ;
+    rdfs:label "Avionics display flicker on approach" ;
+    asrs:involvesAircraft asrs:AS350 ;
+    asrs:involvesComponent asrs:DisplayUnit ;
+    asrs:hasDefect asrs:IntermittentFault ;
+    asrs:locatedAt asrs:Cockpit ;
+    asrs:requiresAction asrs:ReplaceUnit ;
+    asrs:severity "Low" .
+
+asrs:incident_005 a asrs:Incident ;
+    rdfs:label "Main rotor blade crack detected during inspection" ;
+    asrs:involvesAircraft asrs:EC135 ;
+    asrs:involvesComponent asrs:MainRotorBlade ;
+    asrs:hasDefect asrs:StructuralCrack ;
+    asrs:locatedAt asrs:MainRotorSystem ;
+    asrs:requiresAction asrs:ReplaceBlade ;
+    asrs:severity "Critical" .
+
+asrs:incident_006 a asrs:Incident ;
+    rdfs:label "Fuel gauge inaccurate reading during flight" ;
+    asrs:involvesAircraft asrs:Bell407 ;
+    asrs:involvesComponent asrs:FuelSensor ;
+    asrs:hasDefect asrs:CalibrationDrift ;
+    asrs:locatedAt asrs:FuelTank ;
+    asrs:requiresAction asrs:RecalibrateSensor ;
+    asrs:severity "Medium" .
+
+asrs:incident_007 a asrs:Incident ;
+    rdfs:label "Landing gear failed to retract fully" ;
+    asrs:involvesAircraft asrs:Bell407 ;
+    asrs:involvesComponent asrs:LandingGearActuator ;
+    asrs:hasDefect asrs:MechanicalJam ;
+    asrs:locatedAt asrs:LandingGearBay ;
+    asrs:requiresAction asrs:LubricateAndTest ;
+    asrs:severity "High" .
+
+asrs:incident_008 a asrs:Incident ;
+    rdfs:label "Transmission oil temperature exceeding limit" ;
+    asrs:involvesAircraft asrs:EC135 ;
+    asrs:involvesComponent asrs:GearboxTransmission ;
+    asrs:hasDefect asrs:Overheating ;
+    asrs:locatedAt asrs:MainGearbox ;
+    asrs:requiresAction asrs:CoolingSystemCheck ;
+    asrs:severity "High" .
